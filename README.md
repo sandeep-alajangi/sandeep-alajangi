@@ -52,7 +52,7 @@ Interactive roofline calculators, memory/paging/pipelining visualizers, and syst
 | **[`infercore`](https://github.com/sandeep-alajangi/infercore)** | LLM Inference Runtime | `mmap` Safetensors loader, Metal MSL / Accelerate AMX / CUDA kernels, FlashAttention tiling, INT4/INT8 GEMV, Paged KV allocator with CoW & preemption, Radix prefix cache, Sarathi chunked prefill SLO scheduler, `/inferz` roofline profiler & Perfetto traces. | [LLM Inference from Scratch](https://sandeep-alajangi.github.io/posts/infercore-llm-inference-from-scratch.html) |
 | **[`kvmesh`](https://github.com/sandeep-alajangi/kvmesh)** | Disaggregated Serving Fabric | Prefill–Decode router, layer-wise pipelined POSIX SHM/TCP KV transfer with saturation fallback, prefix-cache-aware locality router, 3-tier VRAM/RAM/NVMe KV store with async prefetch, lock-free out-of-process telemetry/lineage sidecar (`1,000×`+ dedup), Goodput-per-GPU-$ auto-tuner, chaos harness & 256-GPU simulator. | [Disaggregated Serving Fabric](https://sandeep-alajangi.github.io/posts/kvmesh-disaggregated-serving-fabric.html) |
 | **[`streamledger`](https://github.com/sandeep-alajangi/streamledger)** | ML Data & Lineage Engine | Zero-copy C++20 + Apache Arrow C Data Interface sharded data engine, `warm_start` async prefetch & deterministic checkpoints, verified SHA-256 DAG operator fusion, `1,000×` iterator-init deduplicated Merkle dataset lineage + 3-phase combiner, automated GPU/MPS input-stall profiler. | [Zero-Copy Data & Lineage](https://sandeep-alajangi.github.io/posts/streamledger-zero-copy-data-lineage.html) |
-| **[`sandeep-alajangi.github.io`](https://sandeep-alajangi.github.io/)** | Interactive Monographs | First-principles engineering monographs and browser-native systems instruments covering roofline & KV physics (`ENG-000`), paged attention, disaggregated pipelining, and zero-copy data lineage. | [Monograph Index](https://sandeep-alajangi.github.io/) |
+| **[`sandeep-alajangi.github.io`](https://sandeep-alajangi.github.io/)** | Personal Website & Engineering Portfolio | Personal website and technical portfolio featuring AI Infrastructure monographs, 10 interactive browser-native systems labs (`ENG-000`–`ENG-003`), full career record, and notes beyond code. | [Visit Site](https://sandeep-alajangi.github.io/) |
 
 ## Verified Apple M5 Pro Benchmark Snapshot
 
@@ -89,7 +89,7 @@ All measurements logged directly in each repository's `benchmarks/results/summar
 - Designed and operated production Redis-backed, low-latency ML online scoring APIs powering real-time CTR prediction and RTB floor-price estimation at tight serving latency budgets.
 - Built offline ML evaluation and backtesting pipelines to validate feature transformations, calibration, and revenue/CTR lift prior to production rollout.
 
-### Goldman Sachs · Control Platforms (`May 2016 – Jul 2016`)
+### Goldman Sachs · Software Engineering Intern, Control Platforms (`May 2016 – Jul 2016`)
 
 - Built automated fee-adjustment reconciliation and regulatory reporting workflows for Control Platforms, improving audit accuracy and eliminating manual reconciliation bottlenecks.
 
