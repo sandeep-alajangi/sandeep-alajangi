@@ -2,7 +2,7 @@
 
 **Tech Lead · AI Infrastructure & Resource Efficiency · Distributed Systems · Low-Latency C++**
 
-Bay Area, CA · [sandeep-alajangi.github.io](https://sandeep-alajangi.github.io) · [LinkedIn](https://www.linkedin.com/in/sandeep-alajangi-8369282b/) · [Email](mailto:alajangi.sandeep@gmail.com)
+Bay Area, CA · [sandeep-alajangi.github.io](https://sandeep-alajangi.github.io) · [LinkedIn](https://www.linkedin.com/in/sandeep-alajangi-8369282b/)
 
 ---
 
